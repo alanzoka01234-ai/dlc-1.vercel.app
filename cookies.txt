@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+linkvertise.com	TRUE	/	FALSE	1999999999	__cf_bm	23vO8LCAa238AVU.B3OO0NdDIoLMs.D8lJz6T_LhemE-1773565577.1955729-1.0.1.1-27NZBQDqKz0UUiLMccGv2poznoIH6vkKkYyAg2T6CoZgXu1ff9VbtM5C0SA3dKz9XA5OacLSJv0d6ToOVKevmJzwNkPoi_VYiUzwtBI460uW1YnaMl7C6YDOLPDNM7EX
+

@@ -1,0 +1,18 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sun, 15 Mar 2026 05:34:08 at https://dlc-1.vercel.app/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://dlc-1.vercel.app/ -O1 "D:\Music\jkkkkkkk" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+06:06:18	Error: 	"Not Found" (404) at link https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/3a327e01-37ee-4ad3-93e9-401f764f49a1/VanillaBiomes_Thumbnail_0.jpg (from https://dlc-1.vercel.app/)
+06:06:19	Error: 	"Not Found" (404) at link https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/0d96b5b9-79ac-402b-a796-3bce90f12348/LittleBigPlanet_Thumbnail_0.jpg (from https://dlc-1.vercel.app/)
+06:06:19	Error: 	"Not Found" (404) at link https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/e620e455-156a-4e47-bfec-385427b02aff/Reverie_Thumbnail_0.jpg (from https://dlc-1.vercel.app/)
+06:06:19	Error: 	"Not Found" (404) at link https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/e71ab4b7-f02d-4ed2-bed7-69a4237008da/SmoothTexturePack_Thumbnail_0.jpg (from https://dlc-1.vercel.app/)
+06:06:19	Error: 	"Not Found" (404) at link https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/276a2797-8484-41ca-ad60-5e9a7e1e5490/Thumbnail_0.jpg (from https://dlc-1.vercel.app/)
+06:06:19	Error: 	"Not Found" (404) at link https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/29c00907-6643-4542-969a-8162673cf6f9/AdvancedPvP_Thumbnail_0.jpg (from https://dlc-1.vercel.app/)
+06:06:19	Error: 	"Not Found" (404) at link https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/d0f4cd27-809e-4ef2-b54b-16ccbb99b40a/damage_indicators_Thumbnail_0.jpg (from https://dlc-1.vercel.app/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 32 minutes 11 seconds : 2649 links scanned, 2641 files written (1145046708 bytes overall) [1146110707 bytes received at 593532 bytes/sec], 2794859 bytes transferred using HTTP compression in 4 files, ratio 18%, 9.9 requests per connection
+(7 errors, 0 warnings, 0 messages)
